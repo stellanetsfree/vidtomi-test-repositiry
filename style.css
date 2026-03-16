@@ -1,1 +1,62 @@
-/* Add styles here */
+body {
+    font-family: 'Nanum Gothic', sans-serif; /* 나눔고딕 폰트 적용 */
+    background-color: #FFDAB9; /* 따뜻한 주황색 배경 */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #E67E22; /* 주황색 계열의 강조색 */
+}
+
+header p {
+    font-size: 1.3em;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.custom-button {
+    background-color: #E67E22; /* 주황색 버튼 */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1.2em;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    display: inline-flex; /* flex로 변경 */
+    align-items: center;
+    gap: 10px;
+}
+
+.custom-button:hover {
+    background-color: #D35400; /* 호버 시 더 진한 주황색 */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.custom-button i {
+    font-size: 1.2em;
+}
